@@ -4,43 +4,41 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="/src/output.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/lucide@1.85.0/dist/umd/lucide.min.js"></script>
     <link rel="icon" type="image/png" href="/src/asset/img/favicon.png">
     <title>Study Match</title>
 </head>
-<body class="font-[Inter] bg-white text-black">
+<body class="font-[Inter] bg-white text-black overflow-x-hidden">
 
     <!-- Navbar -->
     <section class="sticky top-0 z-50 bg-white">
-        <header class="flex items-center justify-between px-20 h-[90px]">
+        <header class="relative flex items-center justify-between gap-4 px-4 sm:px-6 lg:px-10 xl:px-16 h-[76px] sm:h-[86px] bg-white">
 
-            <div class="flex items-center">
-                <img src="./asset/img/logo.png" alt="study match logo"
-                    class="w-40 h-40 object-contain">
-            </div>
+            <a href="#home" class="flex items-center shrink-0">
+                <img src="./asset/img/logo.png" alt="Study Match logo"
+                    class="w-28 sm:w-36 h-16 sm:h-20 object-contain">
+            </a>
 
-            <nav class="flex items-center gap-8">
+            <nav class="hidden md:flex items-center gap-5 lg:gap-8">
 
-                <ul class="flex gap-12">
+                <ul class="flex gap-5 lg:gap-10">
                     <li>
-                        <a href="#" class="flex items-center gap-2 text-gray-700 font-medium hover:text-blue-600">
+                        <a href="#how-it-works" class="flex items-center gap-2 text-gray-700 font-medium hover:text-blue-600">
                             How it works
-                            <i class="fas fa-chevron-down text-xs"></i>
                         </a>
                     </li>
 
                     <li>
-                        <a href="#" class="flex items-center gap-2 text-gray-700 font-medium hover:text-blue-600">
+                        <a href="#features" class="flex items-center gap-2 text-gray-700 font-medium hover:text-blue-600">
                             Features
-                            <i class="fas fa-chevron-down text-xs"></i>
                         </a>
                     </li>
 
                     <li>
-                        <a href="#" class="flex items-center gap-2 text-gray-700 font-medium hover:text-blue-600">
+                        <a href="#about" class="flex items-center gap-2 text-gray-700 font-medium hover:text-blue-600">
                             About Us
-                            <i class="fas fa-chevron-down text-xs"></i>
                         </a>
                     </li>
                 </ul>
@@ -58,41 +56,57 @@
                 </div>
 
             </nav>
+
+            <!-- Mobile navigation -->
+            <details class="md:hidden relative">
+                <summary class="list-none cursor-pointer rounded-lg border border-gray-200 px-4 py-2 text-gray-800 hover:bg-gray-50" aria-label="Open navigation menu">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </summary>
+                <nav class="absolute right-0 top-12 z-50 w-64 rounded-xl border border-gray-200 bg-white p-4 shadow-xl">
+                    <ul class="flex flex-col gap-4 text-sm font-medium text-gray-700">
+                        <li><a class="block py-1 hover:text-blue-600" href="#how-it-works">How it works</a></li>
+                        <li><a class="block py-1 hover:text-blue-600" href="#features">Features</a></li>
+                        <li><a class="block py-1 hover:text-blue-600" href="#about">About Us</a></li>
+                        <li><a class="block rounded-lg border border-gray-300 px-4 py-2 text-center" href="#login">Log In</a></li>
+                        <li><a class="block rounded-lg bg-blue-600 px-4 py-2 text-center text-white" href="#get-started">Get Started</a></li>
+                    </ul>
+                </nav>
+            </details>
         </header>
     </section>
 
     <!-- Hero Section -->
-    <section class="flex justify-center px-16">
+    <section id="home" class="flex justify-center px-4 sm:px-6 lg:px-10 xl:px-16 bg-[#fafafa] pb-8 sm:pb-10">
         <div class="w-full max-w-7xl">
 
-            <div class="grid grid-cols-2 gap-10 items-center">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10 items-center">
 
                 <!-- Left Content -->
-                <div class="py-8">
+                <div class="py-8 sm:py-10 text-center md:text-left">
 
                     <p
-                        class="inline-block bg-blue-600 text-white rounded-full px-5 py-3 text-lg font-medium mb-16">
+                        class="inline-block bg-blue-600 text-white rounded-full px-4 sm:px-5 py-2.5 sm:py-3 text-sm sm:text-base lg:text-lg font-medium mb-8 lg:mb-12">
                         Find Match. Study. Succeed.
                     </p>
 
-                    <h1 class="text-6xl font-bold leading-tight mb-16">
-                        Find the right <br>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-7 lg:mb-10">
+                        Find the right <br class="hidden sm:block">
                         people to <span class="text-blue-600">study</span> with.
                     </h1>
 
-                    <p class="text-xl leading-relaxed mb-12">
+                    <p class="text-base sm:text-lg lg:text-xl leading-relaxed mb-8 lg:mb-10 max-w-xl mx-auto md:mx-0">
                         Connect with students who share your courses,
                         schedule, and study preferences.
                     </p>
 
-                    <div class="flex gap-4">
+                    <div class="flex flex-col sm:flex-row justify-center md:justify-start gap-3 sm:gap-4">
                         <button
-                            class="bg-blue-600 text-white px-8 py-4 rounded-lg text-xl hover:bg-blue-700">
+                            class="bg-blue-600 text-white px-6 sm:px-8 py-3 sm:py-4 rounded-lg text-base sm:text-lg hover:bg-blue-700">
                             Create Account
                         </button>
 
                         <button
-                            class="border-2 border-gray-400 px-8 py-4 rounded-lg text-xl hover:bg-gray-100">
+                            class="border-2 border-gray-400 px-6 sm:px-8 py-3 sm:py-4 rounded-lg text-base sm:text-lg hover:bg-gray-100">
                             Learn More
                         </button>
                     </div>
@@ -100,7 +114,7 @@
                 </div>
 
                 <!-- Right Image -->
-                <div class="flex justify-center">
+                <div class="flex justify-center order-first md:order-none">
                     <img src="/src/asset/img/Illustration.png"
                         alt="Illustration"
                         class="w-full max-w-[640px] h-auto">
@@ -109,13 +123,13 @@
             </div>
 
             <!-- Features -->
-            <div class="flex flex-wrap gap-6 mt-12">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5 mt-8 lg:mt-12">
 
                 <div
-                    class="flex items-center gap-4 w-72 p-5 border border-gray-300 rounded-xl bg-white">
+                    class="flex items-center gap-4 min-w-0 p-4 sm:p-5 border border-gray-300 rounded-xl bg-white">
                     <div
                         class="w-11 h-11 rounded-full bg-blue-50 flex items-center justify-center">
-                        <i class="fa-solid fa-wand-magic-sparkles text-blue-600"></i>
+                        <i data-lucide="sparkles" class="w-8 h-6 text-blue-600"></i>
                     </div>
 
                     <div>
@@ -129,10 +143,10 @@
                 </div>
 
                 <div
-                    class="flex items-center gap-4 w-72 p-5 border border-gray-300 rounded-xl bg-white">
+                    class="flex items-center gap-4 min-w-0 p-4 sm:p-5 border border-gray-300 rounded-xl bg-white">
                     <div
                         class="w-11 h-11 rounded-full bg-blue-50 flex items-center justify-center">
-                        <i class="fa-regular fa-clock text-blue-600"></i>
+                        <i data-lucide="timer-reset" class="w-6 h-6 text-blue-600"></i>
                     </div>
 
                     <div>
@@ -146,10 +160,10 @@
                 </div>
 
                 <div
-                    class="flex items-center gap-4 w-72 p-5 border border-gray-300 rounded-xl bg-white">
+                    class="flex items-center gap-4 min-w-0 p-4 sm:p-5 border border-gray-300 rounded-xl bg-white">
                     <div
-                        class="w-11 h-11 rounded-full bg-blue-50 flex items-center justify-center">
-                        <i class="fa-solid fa-users text-blue-600"></i>
+                        class="w-11 h-11 shrink-0 rounded-full bg-blue-50 flex items-center justify-center">
+                        <i data-lucide="graduation-cap" class="w-8 h-8 text-blue-600"></i>
                     </div>
 
                     <div>
@@ -166,10 +180,763 @@
 
         </div>
     </section>
-    <section>
-        
+   
+    <section id="how-it-works" class="bg-[#fafafa] py-20 px-5 sm:px-8 lg:px-16 overflow-hidden">
+        <div class="max-w-7xl mx-auto">
+
+            <!-- Heading -->
+            <div class="text-center mb-16">
+                <span class="inline-block bg-blue-100 text-blue-600 px-5 sm:px-6 py-2 rounded-full text-sm sm:text-base font-semibold mb-5">
+                    How it Works
+                </span>
+
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-950 mb-4">
+                    Get matched in <span class="text-blue-600">3 simple steps</span>
+                </h2>
+
+                <p class="text-gray-600 text-base sm:text-lg">
+                    It's easy to find your study partner. Just follow these steps
+                </p>
+            </div>
+
+            <!-- Steps Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-14 lg:gap-10">
+
+                <!-- STEP 1 -->
+                <div>
+                    <div class="w-16 h-16 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center text-3xl font-bold mb-5">
+                    01
+                    </div>
+
+                    <!-- Profile Illustration -->
+                    <div class="relative h-72 sm:h-80 flex items-center justify-center mb-8">
+
+                    <div class="absolute inset-9 bg-blue-100/80 rounded-[48%] rotate-[-7deg]"></div>
+
+                    <div class="relative z-10 bg-white border border-gray-200 rounded-2xl shadow-sm p-3 sm:p-4 w-[88%] sm:w-[75%] h-auto min-h-[190px] max-w-sm">
+
+                        <div class="flex items-center gap-3">
+                        <div class="w-14 h-14 rounded-full bg-blue-100 flex items-center justify-center text-3xl">
+                            <img src="./asset/img/Ellipse 4.png" alt="John Doe" class="w-full h-full rounded-full object-cover">
+                        </div>
+
+                        <div>
+                            <h3 class="font-bold text-gray-900">John Doe</h3>
+                            <p class="text-xs text-gray-900">200 Level * Computer Science</p>
+                            <p class="text-xs text-gray-900 mt-1">LAUTECH</p>
+                        </div>
+                        </div>
+
+                        <div class="border-t border-gray-200 mt-4 pt-3">
+                            <h4 class="font-semibold text-sm mb-3">My Courses</h4>
+
+                            <div class="flex flex-wrap gap-1">
+                                <span class="bg-blue-100 text-blue-600 text-xs px-3 py-2 rounded-full">CSC 201</span>
+                                <span class="bg-blue-100 text-blue-600 text-xs px-3 py-2 rounded-full">CSC 202</span>
+                                <span class="bg-blue-100 text-blue-600 text-xs px-3 py-2 rounded-full">CYB 203</span>
+                            </div>
+                        </div>
+
+                        <div class="absolute -right-3 bottom-20 sm:bottom-24 w-9 h-9 sm:w-10 sm:h-10 bg-blue-500 text-white rounded-full flex items-center justify-center shadow-md">
+                        <i class="fa-solid fa-plus"></i>
+                        </div>
+                    </div>
+
+                    <!-- Preferences Card -->
+                    <div class="absolute bottom-1 sm:bottom-4 left-[5%] sm:left-[12%] z-20 bg-white border border-gray-200 rounded-xl shadow-sm p-3 w-[90%] sm:w-[80%]">
+                        <h4 class="text-xs font-bold mb-3">Study Preferences</h4>
+
+                        <div class="flex justify-between gap-2 text-xs text-gray-600">
+                        <span><i class="fa-regular fa-clock text-blue-600"></i> Evening</span>
+                        <span><i class="fa-solid fa-users text-blue-600"></i> Physical</span>
+                        <span><i class="fa-solid fa-location-dot text-blue-600"></i> Campus</span>
+                        </div>
+                    </div>
+
+                    </div>
+
+                    <h3 class="text-2xl font-bold text-blue-600 mb-3">
+                        Build Your Profile
+                    </h3>
+
+                    <p class="text-gray-600 leading-6">
+                        Tell us about yourself – your school, department, level and courses.
+                        It only takes a few minutes.
+                    </p>
+                </div>
+
+                <!-- STEP 2 -->
+                <div>
+                    <div class="w-16 h-16 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center text-3xl font-bold mb-5">
+                    02
+                    </div>
+
+                    <!-- Preferences Illustration -->
+                    <div class="relative h-72 sm:h-80 flex items-center justify-center mb-8">
+
+                    <div class="absolute inset-5 bg-blue-100/80 rounded-[45%] rotate-6"></div>
+
+                    <div class="relative z-10 bg-white border border-gray-200 rounded-2xl shadow-sm p-3 sm:p-4 w-[88%] sm:w-[80%] max-w-sm">
+
+                        <h4 class="font-bold text-sm mb-6">Study Preferences</h4>
+
+                        <!-- Preferred Time -->
+                        <div class="flex items-center gap-4 mb-5">
+                        <i class="fa-regular fa-clock text-xl text-gray-900"></i>
+
+                        <div class="flex-1">
+                            <p class="text-xs font-medium mb-2">Preferred Time</p>
+                            <div class="flex flex-wrap gap-1">
+                            <span class="border rounded-full px-2 py-1 text-[9px]">Morning</span>
+                            <span class="border rounded-full px-2 py-1 text-[9px]">Afternoon</span>
+                            <span class="bg-blue-600 text-white rounded-full px-2 py-1 text-[9px]">Evening</span>
+                            </div>
+                        </div>
+                        </div>
+
+                        <!-- Study Style -->
+                        <div class="flex items-center gap-4 mb-5">
+                        <i class="fa-solid fa-graduation-cap text-xl text-gray-900"></i>
+
+                        <div class="flex-1">
+                            <p class="text-xs font-medium mb-2">Study Style</p>
+                            <div class="flex flex-wrap gap-1">
+                            <span class="border rounded-full px-2 py-1 text-[9px]">Quiet</span>
+                            <span class="bg-blue-600 text-white rounded-full px-2 py-1 text-[9px]">Discussion</span>
+                            <span class="border rounded-full px-2 py-1 text-[9px]">Both</span>
+                            </div>
+                        </div>
+                        </div>
+
+                        <!-- Study Format -->
+                        <div class="flex items-center gap-4 mb-5">
+                        <i class="fa-solid fa-book-open text-xl text-gray-900"></i>
+
+                        <div class="flex-1">
+                            <p class="text-xs font-medium mb-2">Study Format</p>
+                            <div class="flex flex-wrap gap-1">
+                            <span class="bg-blue-600 text-white rounded-full px-2 py-1 text-[9px]">Physical</span>
+                            <span class="border rounded-full px-2 py-1 text-[9px]">Online</span>
+                            <span class="border rounded-full px-2 py-1 text-[9px]">Either</span>
+                            </div>
+                        </div>
+                        </div>
+
+                        <!-- Location -->
+                        <div class="flex items-center gap-4">
+                        <i class="fa-solid fa-location-dot text-xl text-gray-900"></i>
+
+                        <div class="flex-1">
+                            <p class="text-xs font-medium mb-2">Location</p>
+                            <div class="border border-gray-300 rounded-full px-3 py-2 text-xs flex justify-between">
+                            On Campus
+                            <i class="fa-solid fa-chevron-down"></i>
+                            </div>
+                        </div>
+                        </div>
+
+                    </div>
+
+                    <div class="absolute top-0 right-[12%] z-20 w-10 h-10 bg-blue-500 text-white rounded-full flex items-center justify-center shadow-md">
+                        <i class="fa-solid fa-gear"></i>
+                    </div>
+
+                    </div>
+
+                    <h3 class="text-2xl font-bold text-blue-600 mb-3">
+                        Set Your Preferences
+                    </h3>
+
+                    <p class="text-gray-600 leading-6">
+                        Choose when, where and how you like to study. This helps us find
+                        the most compatible people for you.
+                    </p>
+                </div>
+
+                <!-- STEP 3 -->
+                <div>
+                    <div class="w-16 h-16 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center text-3xl font-bold mb-5">
+                    03
+                    </div>
+
+                    <!-- Match Illustration -->
+                    <div class="relative h-72 sm:h-80 flex items-center justify-center mb-8">
+
+                    <div class="absolute inset-5 bg-blue-100/80 rounded-[45%] rotate-[-5deg]"></div>
+
+                    <div class="relative z-10 bg-white border border-gray-200 rounded-2xl shadow-sm p-3 sm:p-5 w-[90%] sm:w-[85%] max-w-sm">
+
+                        <div class="flex items-center gap-3">
+                        <div class="w-14 h-14 rounded-full bg-pink-50 flex items-center justify-center text-3xl">
+                            <img src="./asset/img/Profile.png" alt="Sarah Bello" class="w-full h-full rounded-full object-cover">
+                        </div>
+
+                        <div>
+                            <h3 class="font-bold text-gray-900">Sarah Bello</h3>
+                            <p class="text-xs text-gray-600 mt-1">200 Level * Computer Science</p>
+                            <p class="text-xs text-gray-600 mt-1">LAUTECH</p>
+                        </div>
+                        </div>
+                    
+                        <div class="border-t border-gray-200 mt-4 pt-3">
+
+                        <h4 class="font-semibold text-sm mb-3">My Courses</h4>
+
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-blue-100 text-blue-600 text-xs px-3 py-2 rounded-full">COS 201</span>
+                            <span class="bg-blue-100 text-blue-600 text-xs px-3 py-2 rounded-full">COS 202</span>
+                            <span class="bg-blue-100 text-blue-600 text-xs px-3 py-2 rounded-full">CSC 203</span>
+                        </div>
+
+                        <div class="flex justify-between gap-2 text-[10px] text-gray-600 mb-4">
+                            <span><i class="fa-regular fa-clock text-blue-600"></i> Evening</span>
+                            <span><i class="fa-solid fa-users text-blue-600"></i> Physical</span>
+                            <span><i class="fa-solid fa-location-dot text-blue-600"></i> Campus</span>
+                        </div>
+
+                        <div class="flex gap-2">
+                            <button class="flex-1 border border-blue-600 text-blue-600 rounded-lg py-2 text-xs hover:bg-blue-50 transition">
+                            View Profile
+                            </button>
+
+                            <button class="flex-1 bg-blue-600 text-white rounded-lg py-2 text-xs hover:bg-blue-700 transition">
+                            Connect
+                            </button>
+                        </div>
+
+                        </div>
+                    </div>
+
+                    <div class="absolute top-3 right-[12%] z-20 w-10 h-10 bg-blue-500 text-white rounded-full flex items-center justify-center shadow-md">
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+
+                    </div>
+
+                    <h3 class="text-2xl font-bold text-blue-600 mb-3">
+                        Find Your Match
+                    </h3>
+
+                    <p class="text-gray-600 leading-6">
+                        We'll compare your profile with other students and show you the
+                        best matches based on your compatibility.
+                    </p>
+                </div>
+            </div>
+        </div>
     </section>
 
+    <!-- FEATURES SECTION -->
+    <section id="features" class="bg-[#fafafa] py-20 px-5 sm:px-8 lg:px-16">
+        <div class="max-w-7xl mx-auto">
+
+            <!-- SECTION HEADER -->
+            <div class="text-center max-w-2xl mx-auto mb-14">
+
+                <span class="inline-block bg-blue-100 text-blue-600 px-5 sm:px-6 py-2 rounded-full text-sm sm:text-base font-semibold mb-5">
+                    Features
+                </span>
+
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-950 leading-tight mb-5">
+                    Everything you need to
+                    <br class="hidden sm:block">
+                    find your <span class="text-blue-600">study match.</span>
+                </h2>
+
+                <p class="text-gray-600 text-base sm:text-lg leading-relaxed">
+                    Study Match makes it simple to connect with the right people,
+                    with the right tools, designed for your academic journey.
+                </p>
+
+            </div>
+
+
+            <!-- FEATURES GRID -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+
+                <!-- FEATURE 1: SMART MATCHING -->
+                <div class="group bg-white border border-gray-200 rounded-2xl p-6 sm:p-7 flex items-center gap-5 min-h-[160px] hover:border-blue-300 hover:shadow-lg hover:shadow-blue-100/50 transition-all duration-300">
+
+                    <div class="shrink-0 w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 text-xl group-hover:bg-blue-600 group-hover:text-white transition-colors duration-300">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </div>
+
+                    <div>
+                    <h3 class="text-lg font-bold text-gray-700 mb-1">
+                        Smart Matching
+                    </h3>
+
+                    <p class="text-gray-700 text-sm sm:text-base leading-snug">
+                        Our algorithm matches you with students based on your courses,
+                        preferences, and study habits.
+                    </p>
+                    </div>
+
+                </div>
+
+                <!-- FEATURE 2: GROUP STUDY SPACES -->
+                <div class="group bg-white border border-gray-200 rounded-2xl p-6 sm:p-7 flex items-center gap-5 min-h-[160px] hover:border-blue-300 hover:shadow-lg hover:shadow-blue-100/50 transition-all duration-300">
+
+                    <div class="shrink-0 w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 text-xl group-hover:bg-blue-600 group-hover:text-white transition-colors duration-300">
+                    <i class="fa-solid fa-people-group"></i>
+                    </div>
+
+                    <div>
+                    <h3 class="text-lg font-bold text-gray-700 mb-1">
+                        Group Study Spaces
+                    </h3>
+
+                    <p class="text-gray-700 text-sm sm:text-base leading-snug">
+                        Join or create study groups, share resources, and stay
+                        motivated together.
+                    </p>
+                    </div>
+
+                </div>
+
+                <!-- FEATURE 3: LOCATION-BASED SEARCH -->
+                <div class="group bg-white border border-gray-200 rounded-2xl p-6 sm:p-7 flex items-center gap-5 min-h-[160px] hover:border-blue-300 hover:shadow-lg hover:shadow-blue-100/50 transition-all duration-300">
+
+                    <div class="shrink-0 w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 text-xl group-hover:bg-blue-600 group-hover:text-white transition-colors duration-300">
+                    <i class="fa-solid fa-location-dot"></i>
+                    </div>
+
+                    <div>
+                    <h3 class="text-lg font-bold text-gray-700 mb-1">
+                        Location-Based Search
+                    </h3>
+
+                    <p class="text-gray-700 text-sm sm:text-base leading-snug">
+                        Connect with students near you or find online study partners,
+                        whatever works best for you.
+                    </p>
+                    </div>
+
+                </div>
+
+                <!-- FEATURE 4: FLEXIBLE SCHEDULING -->
+                <div class="group bg-white border border-gray-200 rounded-2xl p-6 sm:p-7 flex items-center gap-5 min-h-[160px] hover:border-blue-300 hover:shadow-lg hover:shadow-blue-100/50 transition-all duration-300">
+
+                    <div class="shrink-0 w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 text-xl group-hover:bg-blue-600 group-hover:text-white transition-colors duration-300">
+                    <i class="fa-regular fa-calendar-check"></i>
+                    </div>
+
+                    <div>
+                    <h3 class="text-lg font-bold text-gray-700 mb-1">
+                        Flexible Scheduling
+                    </h3>
+
+                    <p class="text-gray-700 text-sm sm:text-base leading-snug">
+                        Find people who are available when you are. Study on your
+                        terms - day, evening, or weekend.
+                    </p>
+                    </div>
+
+                </div>
+
+                <!-- FEATURE 5: SAFE AND SECURE -->
+                <div class="group bg-white border border-gray-200 rounded-2xl p-6 sm:p-7 flex items-center gap-5 min-h-[160px] hover:border-blue-300 hover:shadow-lg hover:shadow-blue-100/50 transition-all duration-300">
+
+                    <div class="shrink-0 w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 text-xl group-hover:bg-blue-600 group-hover:text-white transition-colors duration-300">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+
+                    <div>
+                    <h3 class="text-lg font-bold text-gray-700 mb-1">
+                        Safe &amp; Secure
+                    </h3>
+
+                    <p class="text-gray-700 text-sm sm:text-base leading-snug">
+                        Your privacy matters. We keep your data safe and give you
+                        control over your information.
+                    </p>
+                    </div>
+
+                </div>
+
+                <!-- FEATURE 6: REAL-TIME NOTIFICATIONS -->
+                <div class="group bg-white border border-gray-200 rounded-2xl p-6 sm:p-7 flex items-center gap-5 min-h-[160px] hover:border-blue-300 hover:shadow-lg hover:shadow-blue-100/50 transition-all duration-300">
+
+                    <div class="shrink-0 w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 text-xl group-hover:bg-blue-600 group-hover:text-white transition-colors duration-300">
+                    <i class="fa-regular fa-bell"></i>
+                    </div>
+
+                    <div>
+                    <h3 class="text-lg font-bold text-gray-700 mb-1">
+                        Real-Time Notifications
+                    </h3>
+
+                    <p class="text-gray-700 text-sm sm:text-base leading-snug">
+                        Never miss a match, request, or important update.
+                        Stay connected and in the loop.
+                    </p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT US SECTION -->
+    <section id="about" class="bg-[#fafafa] py-16 px-5 sm:px-8 lg:px-16">
+
+        <div class="max-w-7xl mx-auto">
+
+            <!-- SECTION LABEL -->
+            <div class="text-center mb-5">
+            <span class="inline-block bg-blue-100 text-blue-600 px-5 sm:px-6 py-2 rounded-full text-sm sm:text-base font-semibold">
+                About Us
+            </span>
+            </div>
+
+            <!-- HEADING -->
+            <h2 class="text-center text-3xl sm:text-4xl lg:text-[42px] font-bold text-gray-950 leading-tight mb-5">
+                We're on a mission to
+                <span class="text-blue-600">make studying better</span>
+                together.
+            </h2>
+
+            <!-- DESCRIPTION -->
+            <div class="space-y-2 text-gray-600 text-base sm:text-lg leading-relaxed">
+
+                <p>
+                    Study Match was created by students, for students. We understand
+                    the challenges of finding the right people to study with  people
+                    who share your courses, availability, and goals. Our platform
+                    makes it easy to connect with compatible study partners and build
+                    meaningful academic relationships.
+                </p>
+
+                <p>
+                    We believe that learning is better when it's shared. That's why
+                    we're building a community where students can support, motivate
+                    and grow together.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- OUR VALUES SECTION -->
+    <section id="values" class="bg-[#fafafa] py-20 px-5 sm:px-8 lg:px-16">
+
+        <div class="max-w-7xl mx-auto">
+
+            <!-- SECTION HEADER -->
+            <div class="text-center mb-16">
+
+                <span class="inline-block bg-blue-100 text-blue-600 px-5 sm:px-6 py-2 rounded-full text-sm sm:text-base font-semibold mb-5">
+                    Our Values
+                </span>
+
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-700">
+                    What we stand for
+                </h2>
+
+            </div>
+
+
+            <!-- VALUES GRID -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-10">
+
+                <!-- VALUE 1: STUDENT FOCUSED -->
+                <div class="flex flex-col items-start">
+
+                    <div class="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 text-2xl mb-10">
+                        <i class="fa-solid fa-users"></i>
+                    </div>
+
+                    <h3 class="text-2xl font-bold text-gray-700 mb-3">
+                        Student Focused
+                    </h3>
+
+                    <p class="text-gray-700 text-base leading-snug">
+                        Everything we do is designed with students' needs, goals and
+                        success in mind.
+                    </p>
+
+                </div>
+
+                <!-- VALUE 2: INCLUSIVITY -->
+                <div class="flex flex-col items-start">
+
+                    <div class="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 text-2xl mb-10">
+                    <i class="fa-solid fa-bullseye"></i>
+                    </div>
+
+                    <h3 class="text-2xl font-bold text-gray-700 mb-3">
+                        Inclusivity
+                    </h3>
+
+                    <p class="text-gray-700 text-base leading-snug">
+                        We welcome all students, from every background, course and
+                        department.
+                    </p>
+
+                </div>
+
+                <!-- VALUE 3: INNOVATION -->
+                <div class="flex flex-col items-start">
+
+                    <div class="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 text-2xl mb-10">
+                    <i class="fa-regular fa-lightbulb"></i>
+                    </div>
+
+                    <h3 class="text-2xl font-bold text-gray-700 mb-3">
+                        Innovation
+                    </h3>
+
+                    <p class="text-gray-700 text-base leading-snug">
+                        We use technology to create smarter, simpler and more effective
+                        ways to learn.
+                    </p>
+
+                </div>
+
+                <!-- VALUE 4: TRUST & SAFETY -->
+                <div class="flex flex-col items-start">
+
+                    <div class="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 text-2xl mb-10">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+
+                    <h3 class="text-2xl font-bold text-gray-700 mb-3">
+                        Trust &amp; Safety
+                    </h3>
+
+                    <p class="text-gray-700 text-base leading-snug">
+                        We prioritize your privacy, security and well-being at every
+                        step.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- FOOTER SECTION -->
+    <footer class="bg-[#171717] text-white border-t-2 border-blue-500">
+
+    <!-- MAIN FOOTER -->
+    <div class="max-w-[1400px] mx-auto px-6 sm:px-10 lg:px-16 py-16">
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-[1.3fr_0.8fr_1fr_1.4fr_1.4fr] gap-10 lg:gap-12 xl:gap-10">
+
+        <!-- BRAND & SOCIALS -->
+        <div>
+
+            <a href="#" class="flex items-center gap-3 mb-6">
+            <div class="w-14 h-14 flex items-center justify-center">
+                <i class="fa-solid fa-book-open-reader text-4xl text-blue-500"></i>
+            </div>
+
+            <span class="text-xl font-bold whitespace-nowrap">
+                Study <span class="text-blue-500">Match</span>
+            </span>
+            </a>
+
+            <p class="text-gray-300 text-sm leading-6 mb-6 max-w-xs">
+            Connect with students who share your courses, study preferences
+            and schedules.
+            </p>
+
+            <!-- SOCIAL MEDIA -->
+            <div class="flex items-center gap-4">
+
+            <a href="#" aria-label="WhatsApp"
+                class="w-9 h-9 rounded-full bg-blue-900 flex items-center justify-center text-white hover:bg-blue-600 transition">
+                <i class="fa-brands fa-whatsapp"></i>
+            </a>
+
+            <a href="#" aria-label="Instagram"
+                class="w-9 h-9 rounded-full bg-blue-900 flex items-center justify-center text-white hover:bg-blue-600 transition">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="#" aria-label="LinkedIn"
+                class="w-9 h-9 rounded-full bg-blue-900 flex items-center justify-center text-white hover:bg-blue-600 transition">
+                <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+
+            <a href="#" aria-label="X"
+                class="w-9 h-9 rounded-full bg-blue-900 flex items-center justify-center text-white hover:bg-blue-600 transition">
+                <i class="fa-brands fa-x-twitter"></i>
+            </a>
+
+            </div>
+        </div>
+
+
+        <!-- QUICK LINKS -->
+        <div>
+
+            <h3 class="text-lg font-bold mb-5">Quick Links</h3>
+
+            <ul class="space-y-4 text-gray-300 text-sm">
+
+            <li>
+                <a href="#how-it-works" class="hover:text-blue-400 transition">
+                How It Works
+                </a>
+            </li>
+
+            <li>
+                <a href="#features" class="hover:text-blue-400 transition">
+                Features
+                </a>
+            </li>
+
+            <li>
+                <a href="#about" class="hover:text-blue-400 transition">
+                About Us
+                </a>
+            </li>
+
+            <li>
+                <a href="#blog" class="hover:text-blue-400 transition">
+                Blog
+                </a>
+            </li>
+
+            <li>
+                <a href="#faq" class="hover:text-blue-400 transition">
+                FAQ
+                </a>
+            </li>
+
+            </ul>
+        </div>
+
+
+        <!-- LEGAL LINKS -->
+        <div>
+
+            <h3 class="text-lg font-bold mb-5">Legal</h3>
+
+            <ul class="space-y-4 text-gray-300 text-sm">
+
+            <li>
+                <a href="privacy-policy.html" class="hover:text-blue-400 transition">
+                Privacy Policy
+                </a>
+            </li>
+
+            <li>
+                <a href="terms.html" class="hover:text-blue-400 transition">
+                Terms of Service
+                </a>
+            </li>
+
+            <li>
+                <a href="cookie-policy.html" class="hover:text-blue-400 transition">
+                Cookie Policy
+                </a>
+            </li>
+
+            <li>
+                <a href="community-guidelines.html" class="hover:text-blue-400 transition">
+                Community Guidelines
+                </a>
+            </li>
+
+            </ul>
+        </div>
+
+
+        <!-- CONTACT INFORMATION -->
+        <div>
+
+            <h3 class="text-lg font-bold mb-5">Contact</h3>
+
+            <ul class="space-y-5 text-gray-300 text-sm">
+
+            <li>
+                <a href="mailto:studymatch@gmail.com"
+                class="hover:text-blue-400 transition break-all">
+                studymatch@gmail.com
+                </a>
+            </li>
+
+            <li>
+                <span>Ogbomoso, Oyo State, Nigeria</span>
+            </li>
+
+            <li>
+                <a href="tel:+2347012345678"
+                class="hover:text-blue-400 transition">
+                +234 701 234 5678
+                </a>
+            </li>
+
+            </ul>
+        </div>
+
+
+        <!-- NEWSLETTER -->
+        <div>
+
+            <h3 class="text-lg font-bold mb-4">
+            Subscribe to newsletter
+            </h3>
+
+            <p class="text-gray-300 text-sm leading-6 mb-5">
+            Get the latest updates, features and study tips.
+            </p>
+
+            <form action="#" method="POST" class="space-y-4">
+
+            <div class="relative">
+
+                <i class="fa-regular fa-envelope absolute left-5 top-1/2 -translate-y-1/2 text-gray-300"></i>
+
+                <input
+                type="email"
+                name="email"
+                placeholder="Enter your Email"
+                required
+                class="w-full bg-transparent border border-gray-400 rounded-lg py-3.5 pl-12 pr-4 text-sm text-white placeholder-gray-300 outline-none focus:border-blue-500 transition"
+                >
+
+            </div>
+
+            <button
+                type="submit"
+                class="w-full bg-blue-600 hover:bg-blue-700 text-white font-medium py-3 rounded-lg transition duration-300">
+                Subscribe
+            </button>
+
+            </form>
+
+        </div>
+
+        </div>
+    </div>
+
+
+    <!-- COPYRIGHT -->
+    <div class="border-t border-gray-500/70">
+
+        <div class="max-w-[1400px] mx-auto px-6 sm:px-10 lg:px-16 py-7">
+
+        <p class="text-gray-300 text-sm sm:text-base text-center sm:text-left">
+            © 2026 Study Match. All rights reserved.
+        </p>
+
+        </div>
+
+    </div>
+
+    </footer>
+
+
+
+
+
+    <script>
+        lucide.createIcons();
+    </script>
 </body>
 
 </html>
